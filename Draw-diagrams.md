@@ -2,7 +2,20 @@
 
 - Prefer pink hydras for simplicity.
 - (◄,▼,▲,►) in utf16: (0x25C4,0x25BC,0x25B2,0x25BA)
-- (|- etc) in utf16: ()
+- Lines in utf16
+```
+─ │
+0x2500, 0x2502
+```
+- Corners in utf16
+```
+┌► ─┐  │ ▲
+│   ▼ ◄┘ └─
+0x250C, 0x2510, 0x2518, 0x2514
+◄┐┌─ │  ▲
+ │▼  └►─┘
+0x2510, 0x250C, 0x2514, 0x2518
+```
 - Catchy keymaps: venn ascii, venn extended
 
 ### Recommended setup

@@ -27,7 +27,7 @@ return M
 
 Includes setup and graceful error handling, if wanted.
 
-```
+```lua
 local selmove_hint = [[
  Arrow^^^^^^
  ^ ^ _k_ ^ ^
