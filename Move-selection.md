@@ -1,3 +1,10 @@
+### Why mini.move with hydra?
+
+Requirements with underlying code model change or text becomes too big or
+reformatting makes the graphics ugly. Now one has to move boxes or block
+selections or line selections repeatedly until the layout looks nice.
+Having a plugin to handle edge cases consistently sounds like a good idea.
+
 ### General
 
 - Prefer pink hydras for simplicity.

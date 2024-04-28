@@ -1,3 +1,20 @@
+### Why venn with hydra?
+
+venn.nvim offers ascii and utf diagram drawing via virtual edit.
+Virtual edit (:h virtualedit) offers positioning the cursor anywhere, which is
+convenient together with virtual replace (:h gR) to write text, drawing or
+moving selections.
+Unfortunately there are many ways to draw and move text, so one may want to not
+waste precious keybindings for 1 key-press actions ought to be fast for drawing
+utf, ascii or moving a selected blocks to adjust sizes.
+As example, there are 4 basic directions only for utf without covering diagonals
+plus one key for boxing, but this does not cover dense arrow-only creation
+with again 4 directions.
+An even bigger amount is needed, if movements only are wanted or distinguish
+diagonals with and without movements.
+Covering this amount of combinations becomes only sane with a modal approach,
+for which hydra is one option.
+
 ### General
 
 - Prefer pink hydras for simplicity.
