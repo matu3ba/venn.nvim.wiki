@@ -18,7 +18,6 @@ for which hydra is one option.
 ### General
 
 - Prefer pink hydras for simplicity.
-- (◄,▼,▲,►) in utf16: (0x25C4,0x25BC,0x25B2,0x25BA)
 - Arrows in utf16
 ```
 default ones
