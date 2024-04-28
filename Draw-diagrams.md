@@ -4,14 +4,13 @@ venn.nvim offers ascii and utf diagram drawing via virtual edit.
 Virtual edit (:h virtualedit) offers positioning the cursor anywhere, which is
 convenient together with virtual replace (:h gR) to write text, drawing or
 moving selections.
-Unfortunately there are many ways to draw and move text, so one may want to not
-waste precious keybindings for 1 key-press actions ought to be fast for drawing
-utf, ascii or moving a selected blocks to adjust sizes.
-As example, there are 4 basic directions only for utf without covering diagonals
-plus one key for boxing, but this does not cover dense arrow-only creation
-with again 4 directions.
-An even bigger amount is needed, if movements only are wanted or distinguish
-diagonals with and without movements.
+Draw actions ought to be fast, meaning 1 key-press, but there are many options:
+- 4 basic directions (hjkl)
+- 4 arrow only draw commands for dense graphics
+- 4 diagonal direction movements with 2 diagonals
+- 2 diagonals without movements
+- box with overwriting or complementing existing content
+- the same for ascii and utf
 Covering this amount of combinations becomes only sane with a modal approach,
 for which hydra is one option.
 
@@ -19,6 +18,15 @@ for which hydra is one option.
 
 - Prefer pink hydras for simplicity.
 - (◄,▼,▲,►) in utf16: (0x25C4,0x25BC,0x25B2,0x25BA)
+- Arrow in utf16
+```
+default ones
+◄, ▼, ▲, ►
+0x25C4, 0x25BC, 0x25B2, 0x25BA
+curvy one: ➤ 0x27A4
+◀, ▾, ▴, ▶
+0x25C0, 0x25BE, 0x25B4, 0x25B6
+```
 - Lines in utf16
 ```
 ─ │
