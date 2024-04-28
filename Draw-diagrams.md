@@ -11,6 +11,7 @@ Draw actions ought to be fast, meaning 1 key-press, but there are many options:
 - 2 diagonals without movements
 - box with overwriting or complementing existing content
 - the same for ascii and utf
+
 Covering this amount of combinations becomes only sane with a modal approach,
 for which hydra is one option.
 
